@@ -1,0 +1,9 @@
+{
+  "name": "Higher or Lower: Food Edition",
+  "short_name": "Food H/L",
+  "description": "Guess which food has more calories or protein!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1814",
+  "theme_color": "#1a1814"
+}
